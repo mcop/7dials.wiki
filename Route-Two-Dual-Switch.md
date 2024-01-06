@@ -65,4 +65,4 @@ This final linked video demonstrates how the normalisation between the two switc
 
 [Here’s a link to build information for the DIY kit.](https://docs.google.com/spreadsheets/d/1wg_cqzuiyMHKkDE1c4eYfdx2wnnBMyvDsO1Q1nh9thw/edit?usp=sharing)
 
-[Route Two Schematic](https://drive.google.com/file/d/1OwmmElXsMm2NfkOyAtBcOy8VB6d9OHcL/view?usp=sharing)`
+[Route Two Schematic](https://drive.google.com/file/d/1OwmmElXsMm2NfkOyAtBcOy8VB6d9OHcL/view?usp=sharing)
