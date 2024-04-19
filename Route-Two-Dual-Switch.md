@@ -61,7 +61,7 @@ This final linked video demonstrates how the normalisation between the two switc
  <img src="http://img.youtube.com/vi/pS0MA9md-go/mqdefault.jpg" alt="Watch the video" width="640" height="360" border="10" />
 </a>
 
-### Build Document
+### Documentation
 
 [Here’s a link to build information for the DIY kit.](https://docs.google.com/spreadsheets/d/1wg_cqzuiyMHKkDE1c4eYfdx2wnnBMyvDsO1Q1nh9thw/edit?usp=sharing)
 
