@@ -1,6 +1,6 @@
 # Route Two Dual Switch
 
-### Introduction
+## Introduction
 
 The Route Two is a dual switch module with each channel made up of two switches normalised as a Single Pole Double Throw (SPDT) switch. The switches are bi-directional meaning they can be used to switch signals in either direction.
 
