@@ -8,4 +8,6 @@ While my involvement with 7dials ended a while ago, should you have any queries,
 
 Use the links to the right to select a module.
 
+More of my designs can be found in my [Personal Projects Wiki](https://github.com/mcop/projects/wiki).
+
 ![7dials logo](https://user-images.githubusercontent.com/14010890/227320928-5327ee43-736d-46a2-81aa-7f3f98102fbf.png)
