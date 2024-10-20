@@ -6,7 +6,7 @@ The Route Two is a dual switch module with each channel made up of two switches 
 
 ![RouteTwo01](https://user-images.githubusercontent.com/14010890/227320487-4b013cd4-e342-4812-9528-80bb6c9969d2.png)
 
-### The Panel
+## The Panel
 
 The panel for this module is double sided so can be fitted either way up. For the purpose of this manual we will assume the panel is fitted with the controls at the bottom and switches at the top. If you’ve fitted the panel the other way round please rotate this manual 180 degrees to read!!
 
@@ -32,7 +32,7 @@ Moving further down the panel we come to the mode switch. There are two modes �
 
 The electronic switches used in this module have a low on resistance (the datasheet states max 35Ω), meaning they have only a very slight effect when switching pitch control voltages. This will of course vary with the input impedance of any oscillator and the output impedance of any control voltage source.
 
-### Normalising one channel to the other
+## Normalising one channel to the other
 
 There are two jumpers on the board that enable you to normalise one channel to the other – this allows one channel to control the other until the normalisation is broken.
 
@@ -61,7 +61,7 @@ This final linked video demonstrates how the normalisation between the two switc
  <img src="http://img.youtube.com/vi/pS0MA9md-go/mqdefault.jpg" alt="Watch the video" width="640" height="360" border="10" />
 </a>
 
-### Documentation
+## Documentation
 
 [Here’s a link to build information for the DIY kit.](https://docs.google.com/spreadsheets/d/1wg_cqzuiyMHKkDE1c4eYfdx2wnnBMyvDsO1Q1nh9thw/edit?usp=sharing)
 
