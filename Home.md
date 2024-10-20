@@ -2,7 +2,7 @@ Welcome to the 7dials wiki!
 
 Here you'll find information on the DIY modules I designed initially for my own modular system and then offered as kits by 7dials. My involvement was only in developement and design of the modules in my spare time - I already have a day job that keeps me busy. Kits were marketed produced and supplied to retailers by someone else. It was never my desire to make money from these designs.
 
-While my involvement with 7dials ended a while ago, should you have any queries feel free to contact me via [Mod Wiggler](https://www.modwiggler.com/forum/) - my username there is mcop. I visit the forum fairly regularly.
+While my involvement with 7dials ended a while ago, should you have any queries, feel free to contact me via [Mod Wiggler](https://www.modwiggler.com/forum/) - my username there is mcop. I visit the forum fairly regularly.
 
 Use the links to the right to select a module.
 
