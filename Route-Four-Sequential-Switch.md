@@ -1,6 +1,6 @@
 # Route Four Sequential Switch
 
-### Introduction
+## Introduction
 
 The Route Four is a sequential switch with control over direction as well as reset. Alternatively the active step can be selected via binary addressing.
 
@@ -8,7 +8,7 @@ It’s made up of four bi-directional switches which are normalised on one side,
 
 ![RouteFour01](https://user-images.githubusercontent.com/14010890/227321097-7448b3f8-9711-4ef5-9bbc-f59fdb2e2f44.png)
 
-### The Panel
+## The Panel
 The panel for this module is double sided so can be fitted either way up. For the purpose of this manual we will assume the panel is fitted with the controls at the bottom and switches at the top. If you’ve fitted the panel the other way round please rotate this manual 180 degrees to read!!
 
 At the top of the panel we have the four switches. Each switch has an LED between the jacks to indicate which stage is active. Below the LED is a binary representation of the switches address.
@@ -23,7 +23,7 @@ Here’s a link video which hopefully makes things a bit clearer!
  <img src="http://img.youtube.com/vi/0Fd_a8_5U2g/mqdefault.jpg" alt="Watch the video" width="640" height="360" border="10" />
 </a>
 
-### Controls
+## Controls
 Below the switches we have the 3 control inputs. Up/Down selects which direction the switch is clocked. Reset sets the switch back to stage 00 and the Clock input moves the switch to the next stage.
 
 All of these inputs are comparator based meaning they will operate with any signal that crosses the switching threshold – meaning that as well as gates and triggers, bipolar signals from LFO’s and oscillators along with signals such as envelopes can also be used as long as they have a high enough amplitude.
@@ -32,7 +32,7 @@ The threshold voltage is approximately 1.5volts and the maximum frequency that w
 
 Moving further down the panel we come to the two mode switches.
 
-#### Momentary/Latching switch.
+### Momentary/Latching switch.
 
 In Count mode this switch will only effect the Up/Down input or button. In Address mode the switch effects the Up/Down and Clock inputs along with the Up/Down and Step buttons.
 
@@ -40,7 +40,7 @@ When the switch is set to momentary the Up/Down and Clock inputs will be high as
 
 When the switch is set to latching each time a high signal is put into the Up/Down and Clock inputs or either the Up/Down or Step Buttons are pressed that stage toggles between high and low.
 
-#### Address Mode
+### Address Mode
 
 This mode enables each stage to be selected via it’s 2 bit binary address.
 
