@@ -23,7 +23,7 @@ The Gate Output differs depending on which mode the channel is in. In momentary 
 Here's a link to a video demonstrating the different Gate Output modes.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=jZAFRP0rOkk" target="_blank">
- <img src="http://img.youtube.com/vi/jZAFRP0rOkk/mqdefault.jpg" alt="Watch the video" width="640" height="360" border="10" />
+ <img src="https://github.com/mcop/7dials/blob/main/assets/R2GateOutLink.jpg" alt="Watch the video" width="640" height="360" border="10" />
 </a>
 
 The Clock Input is comparator based meaning it will operate with any signal that crosses the switching threshold. This means that as well as gates and triggers, bipolar signals from LFO’s and oscillators along with signals such as envelopes can also be used as long as they have a high enough amplitude. The threshold voltage is approximately 1.5 volts and the maximum frequency the module will switch at is approximately 3kHz.
@@ -44,7 +44,7 @@ The image below shows where one of the jumpers is fitted. To change or remove th
 The video linked below shows switching operation with the different modes. One channel is normalised to the other here to demonstrate how the normalisation works.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=HWvGNpqEsCY" target="_blank">
- <img src="http://img.youtube.com/vi/HWvGNpqEsCY/mqdefault.jpg" alt="Watch the video" width="640" height="360" border="10" />
+ <img src="https://github.com/mcop/7dials/blob/main/assets/R2SwitchingLink.jpg" alt="Watch the video" width="640" height="360" border="10" />
 </a>
 
 
@@ -52,13 +52,13 @@ This next linked video illustrates how the switch can be used for dividing down.
 
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=etn6ifdC-jE" target="_blank">
- <img src="http://img.youtube.com/vi/etn6ifdC-jE/mqdefault.jpg" alt="Watch the video" width="640" height="360" border="10" />
+ <img src="https://github.com/mcop/7dials/blob/main/assets/R2DividingLink.jpg" alt="Watch the video" width="640" height="360" border="10" />
 </a>
 
 This final linked video demonstrates how the normalisation between the two switches in each channel works.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=pS0MA9md-go" target="_blank">
- <img src="http://img.youtube.com/vi/pS0MA9md-go/mqdefault.jpg" alt="Watch the video" width="640" height="360" border="10" />
+ <img src="https://github.com/mcop/7dials/blob/main/assets/R2NormLink.jpg" alt="Watch the video" width="640" height="360" border="10" />
 </a>
 
 ## Documentation
